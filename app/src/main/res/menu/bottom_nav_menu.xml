@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/navigation_game"
+        android:title="Игра" />
+
+    <item
+        android:id="@+id/navigation_rules"
+        android:title="Правила" />
+
+    <item
+        android:id="@+id/navigation_about"
+        android:title="Об авторе" />
+
+</menu>
